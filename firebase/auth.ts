@@ -5,6 +5,7 @@ import {
   onAuthStateChanged,
   User,
 } from "firebase/auth";
+// @ts-ignore
 import { auth } from "./config";
 
 const provider = new GoogleAuthProvider();
